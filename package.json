@@ -8,31 +8,15 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "tsx watch src/server.ts",
     "seed:admin": "npx tsx src/script/seedAdmin.ts",
-    "build": "prisma generate && tsup src/server.ts --format esm --platform node --target node20 --outDir api --external pg-native --external dotenv --external @prisma/client --external @prisma/adapter-pg --external better-auth --external express --external cors --external nodemailer --external pg",
+
+    "build": "prisma generate && tsup src/server.ts --format esm --platform node --target node20 --outDir api --external pg-native --external dotenv --external @prisma/client --external @prisma/adapter-pg --external express --external cors --external nodemailer --external pg",
+
     "postinstall": "prisma generate",
     "start": "node api/server.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Ridoan-75/MediStore-Backend.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/Ridoan-75/MediStore-Backend/issues"
-  },
-  "homepage": "https://github.com/Ridoan-75/MediStore-Backend#readme",
-  "devDependencies": {
-    "@types/cookie-parser": "^1.4.10",
-    "@types/cors": "^2.8.19",
-    "@types/express": "^5.0.6",
-    "@types/node": "^25.2.3",
-    "nodemon": "^3.1.11",
-    "prisma": "^7.4.0",
-    "ts-node": "^10.9.2",
-    "tsx": "^4.21.0",
-    "typescript": "^5.9.3"
   },
   "dependencies": {
     "@prisma/adapter-pg": "^7.4.0",
@@ -46,5 +30,16 @@
     "nodemailer": "^7.0.13",
     "pg": "^8.18.0",
     "tsup": "^8.5.1"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.2.3",
+    "nodemon": "^3.1.11",
+    "prisma": "^7.4.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
   }
 }
